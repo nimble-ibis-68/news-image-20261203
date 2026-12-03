@@ -1,8 +1,14 @@
 # The World Today — 3 December 2026
 
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/nimble-ibis-68/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/nimble-ibis-68/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
 A one-image summary of the world's news of Thursday 3 December 2026, entered
 in the make.fun daily news-image bounty
 (`news-image-20261203`).
+
+Try make.fun with my referral link: https://make.fun/r/3cjmmjyw
 
 ![The World Today — 3 December 2026](entry.png)
 
